@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Simple Pokedex Search</title>
+    <meta
+      name="description"
+      content="Search for a Pokemon by name and view its basic details."
+    />
+  </head>
+  <body>
+    <main class="app-shell">
+      <section class="hero">
+        <p class="eyebrow">Frontend-only Pokedex</p>
+        <h1>Find one Pokemon fast.</h1>
+        <p class="hero-copy">
+          Search by name to view basic details, loading feedback, and clear error
+          states in a simple responsive layout.
+        </p>
+      </section>
+
+      <section
+        class="pokedex-panel"
+        aria-labelledby="pokedex-title"
+      >
+        <div class="panel-header">
+          <h2 id="pokedex-title">Pokemon lookup</h2>
+          <p>Search for a single Pokemon and review its core information.</p>
+        </div>
+
+        <div id="app" class="app-content"></div>
+      </section>
+    </main>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
